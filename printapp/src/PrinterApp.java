@@ -24,6 +24,7 @@ public class PrinterApp {
         System.out.println(number1 + " + " + number2 + " = " + addition);
         subtraction = number1 - number2;
         System.out.println(number1 + " - " + number2 + " = " + subtraction);
+        // Division
         division = (double) number1 / number2; 
         System.out.println(number1 + " / " + number2 + " = " + division);
         
