@@ -13,6 +13,7 @@ public class PrinterApp {
         System.out.print("This app is made by: ");
         creator = "Your Name";
         System.out.println(creator);
+        // Declare two numeric variables
         number1 = 5;  
         number2 = 2;  
         System.out.println("The value of number1 is " + number1);
